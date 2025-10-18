@@ -52,6 +52,7 @@ body{
     border-radius: 1rem;
     border: none;
     margin-top: 4vh;
+    margin-bottom: 4vh;
 }
 #msg{
     color: #000000;
@@ -62,5 +63,6 @@ body{
     margin-top: 2vh;
 }
 .hide{
-    display: non
+    display: none;
+
 }
